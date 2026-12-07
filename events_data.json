@@ -1,166 +1,272 @@
 {
-  "updated_at": "2026-12-07 09:00:00",
-  "count": 3,
+  "updated_at": "2026-12-07 07:04:59",
+  "count": 14,
   "events": [
     {
       "id": 1,
-      "category": "스토브리그",
+      "category": "대회",
       "status": "모집중",
       "hasU12": true,
-      "org": "거창군축구협회 · 거창군",
-      "title": "거창한거창 초등부 축구 동계 스토브리그",
-      "region": "거창",
-      "venue": "거창스포츠파크 · 제2스포츠타운 · 거창중앙고 일원",
-      "eventDate": "동계 시즌 일정 (공고 확인)",
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "한국유소년축구연합회 Korea Youth Football Federation",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
       "recruitPeriod": "모집 공고 확인",
-      "ageGroup": "초등부 4~6학년 (U-12 포함)",
-      "fee": "공고·주관기관 기준 안내",
-      "contact": "거창군축구협회 / 거창군 체육시설사업소",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
       "totalTeams": 24,
-      "currentTeams": 18,
-      "weather": "동계 기온·방한 장비 확인",
-      "facility": "다수 구장 운영 · 연습경기 및 훈련",
-      "stays": [
-        {
-          "name": "거창수승대펜션 노랑펜션",
-          "rating": 5.0,
-          "desc": "경남 거창군 북상면 월성리 · 팀/가족 숙박 검토"
-        },
-        {
-          "name": "거창 강가 펜션 & 캠핑장",
-          "rating": 4.4,
-          "desc": "경남 거창군 북상면 · 체류 여건 확인"
-        },
-        {
-          "name": "거창 풍차마을펜션",
-          "rating": 4.2,
-          "desc": "경남 거창군 덕유월성로 · 북상면 권역 숙소"
-        },
-        {
-          "name": "거창아모르펜션",
-          "rating": 4.1,
-          "desc": "경남 거창군 북상면 병곡리 · 가족 체류 검토"
-        },
-        {
-          "name": "그랜드모텔",
-          "rating": 3.9,
-          "desc": "경남 거창군 거창읍 중앙리 · 읍내 접근성 확인"
-        }
-      ],
-      "foods": [
-        {
-          "name": "가치",
-          "rating": 4.8,
-          "desc": "경남 거창군 거창읍 강변로 · 예약·운영 시간 확인"
-        },
-        {
-          "name": "거창산마루",
-          "rating": 4.5,
-          "desc": "경남 거창군 송계로 · 전골 및 주차 확인"
-        },
-        {
-          "name": "두레한정식",
-          "rating": 4.4,
-          "desc": "경남 거창군 거창읍 공수들6길 · 한식 상차림"
-        }
-      ],
-      "url": "https://www.thekorea.kr/news/449877",
-      "crawled_at": "2026-12-07 09:00"
+      "currentTeams": 0,
+      "url": "https://kyff.kr",
+      "crawled_at": "2026-12-07 07:04"
     },
     {
       "id": 2,
-      "category": "스토브리그",
+      "category": "대회",
       "status": "모집중",
       "hasU12": true,
-      "org": "한국유소년축구연합회 (KYFF)",
-      "title": "보은 동계 스토브리그 참가팀 모집",
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "한국유소년축구연합회",
       "region": "보은",
-      "venue": "충북 보은 스포츠파크 인조 A·B구장",
-      "eventDate": "동계 1·2차 일정 (공고 확인)",
-      "recruitPeriod": "모집 진행 중",
-      "ageGroup": "U-9 · U-10 · U-11 · U-12",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
       "fee": "공고 기준 안내",
-      "contact": "한국유소년축구연합회",
-      "totalTeams": 32,
-      "currentTeams": 22,
-      "weather": "동계 추위·바람 대비 필요",
-      "facility": "보은 스포츠파크 인조구장",
-      "stays": [
-        {
-          "name": "속리산가자펜션",
-          "rating": 5.0,
-          "desc": "충북 보은군 속리산면 사내1길 · 객실 직접 확인"
-        },
-        {
-          "name": "보은 유로무인텔",
-          "rating": 3.7,
-          "desc": "충북 보은군 보은읍 보청대로 · 읍내 이동 편의"
-        },
-        {
-          "name": "라온호텔",
-          "rating": 3.1,
-          "desc": "충북 보은군 속리산면 사내리 · 속리산면 권역"
-        }
-      ],
-      "foods": [
-        {
-          "name": "송화식당",
-          "rating": 4.2,
-          "desc": "충북 보은군 보은읍 삼산리 · 정식 메뉴"
-        },
-        {
-          "name": "김천식당",
-          "rating": 4.0,
-          "desc": "충북 보은군 보은읍 삼산로1길 · 순대전골·국밥"
-        }
-      ],
-      "url": "https://kyff.kr/association_news/11",
-      "crawled_at": "2026-12-07 09:00"
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/infomation",
+      "crawled_at": "2026-12-07 07:04"
     },
     {
       "id": 3,
-      "category": "스토브리그",
-      "status": "마감임박",
+      "category": "대회",
+      "status": "모집중",
       "hasU12": true,
-      "org": "전국 유소년 축구 클럽·주관단체",
-      "title": "포천 동계 스토브리그 참가팀 모집",
-      "region": "포천",
-      "venue": "경기도 포천시 일원",
-      "eventDate": "동계 분할 일정 (공고 확인)",
-      "recruitPeriod": "선착순 모집 진행",
-      "ageGroup": "U-12·초등부 포함 유소년",
-      "fee": "주관 단체 공고 기준 안내",
-      "contact": "공고 원문 확인",
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "대회신청문의",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
       "totalTeams": 24,
-      "currentTeams": 21,
-      "weather": "경기 북부 동계 한파 주의",
-      "facility": "분할 일정 운영",
-      "stays": [
-        {
-          "name": "포천 시내·일동 인근 숙소",
-          "rating": null,
-          "desc": "경기도 포천시 일원 · 구글 지도 검색·길찾기"
-        }
-      ],
-      "foods": [
-        {
-          "name": "어느달",
-          "rating": 4.8,
-          "desc": "경기도 포천시 정문동길 · 영업시간 확인"
-        },
-        {
-          "name": "갈비1987",
-          "rating": 4.7,
-          "desc": "경기도 포천시 이동면 화동로 · 좌석 확인"
-        },
-        {
-          "name": "고향나들이",
-          "rating": 4.2,
-          "desc": "경기도 포천시 신북면 심곡리 · 오리·가마솥밥"
-        }
-      ],
-      "url": "https://www.band.us",
-      "crawled_at": "2026-12-07 09:00"
+      "currentTeams": 0,
+      "url": "https://kyff.kr/competition_inquiry",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 4,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "대회 운영시스템",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/#",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 5,
+      "category": "스토브리그",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "⚽ 2027 KYFF 보은 동계 스토브리그 참가팀 모집! ❄️",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/11",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 6,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "KYFF U12 대표팀, 중국 선양 국제유소년축구대회 출전",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/10",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 7,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "2026 서천 KY페더레이션컵 전국유소년축구페스티벌 참가팀 모집",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/7",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 8,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "2026 청춘양구컵 춘계 전국유소년축구페스티벌 참가팀 모집",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/6",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 9,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "한국유소년축구연합회 대표팀 전임지도자 임명식 개최",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/5",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 10,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "2026 한국유소년축구연합회 연령별 대표팀 선발 안내",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/4",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 11,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "[대회공지] 2026 KY페더레이션컵 춘계 전국유소년축구페스티벌",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/association_news/2",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 12,
+      "category": "대회",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구연합회(KYFF)",
+      "title": "한국유소년축구연합회소개",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구연합회(KYFF)",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://kyff.kr/infomation",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 13,
+      "category": "스토브리그",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구교육원",
+      "title": "공지 2027 보은 동계스토브리그 안내입니다!",
+      "region": "보은",
+      "venue": "보은 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구교육원",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://www.nyses.or.kr/notice/85",
+      "crawled_at": "2026-12-07 07:04"
+    },
+    {
+      "id": 14,
+      "category": "동계훈련",
+      "status": "모집중",
+      "hasU12": true,
+      "org": "한국유소년축구교육원",
+      "title": "공지 2027 양양 동계전지훈련 안내입니다!",
+      "region": "양양",
+      "venue": "양양 일원",
+      "eventDate": "공고 원문 확인",
+      "recruitPeriod": "모집 공고 확인",
+      "ageGroup": "U-12 포함 유소년",
+      "fee": "공고 기준 안내",
+      "contact": "한국유소년축구교육원",
+      "totalTeams": 24,
+      "currentTeams": 0,
+      "url": "https://www.nyses.or.kr/notice/76",
+      "crawled_at": "2026-12-07 07:04"
     }
   ]
 }

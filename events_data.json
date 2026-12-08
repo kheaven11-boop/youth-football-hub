@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 07:04:59",
+  "updated_at": "2026-12-08 01:04:50",
   "count": 14,
   "events": [
     {
@@ -19,7 +19,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 2,
@@ -38,7 +38,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/infomation",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 3,
@@ -57,7 +57,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/competition_inquiry",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 4,
@@ -76,7 +76,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/#",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 5,
@@ -95,7 +95,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/11",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 6,
@@ -114,7 +114,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/10",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 7,
@@ -133,7 +133,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/7",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 8,
@@ -152,7 +152,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/6",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 9,
@@ -171,7 +171,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/5",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 10,
@@ -190,7 +190,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/4",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 11,
@@ -209,7 +209,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/association_news/2",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 12,
@@ -228,7 +228,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://kyff.kr/infomation",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 13,
@@ -247,7 +247,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://www.nyses.or.kr/notice/85",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     },
     {
       "id": 14,
@@ -266,7 +266,7 @@
       "totalTeams": 24,
       "currentTeams": 0,
       "url": "https://www.nyses.or.kr/notice/76",
-      "crawled_at": "2026-12-07 07:04"
+      "crawled_at": "2026-12-08 01:04"
     }
   ]
 }
